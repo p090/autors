@@ -1,0 +1,67 @@
+/* Стили для админ-панели */
+.admin-body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #e9edf2 100%);
+    padding-bottom: 2rem;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.stats-card {
+    transition: transform 0.2s;
+    cursor: pointer;
+    border: none;
+}
+
+.stats-card:hover {
+    transform: translateY(-5px);
+}
+
+.author-card.admin-card {
+    transition: all 0.3s;
+    border-left: 4px solid #0d6efd;
+    margin-bottom: 1rem;
+}
+
+.author-card.admin-card:hover {
+    transform: translateX(5px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.author-card.admin-card.no-meta {
+    border-left-color: #ffc107;
+    background: #fffbf0;
+}
+
+.work-badge {
+    background: #e9ecef;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.25rem;
+    font-size: 0.8rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.thumbnail-badge {
+    background: #28a745;
+    color: white;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.author-card {
+    animation: fadeIn 0.5s ease-out;
+}
+
+.toast-container {
+    z-index: 1050;
+}
+
+.btn-action {
+    margin: 0 0.25rem;
+}
